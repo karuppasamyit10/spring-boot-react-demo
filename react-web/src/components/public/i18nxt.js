@@ -21,7 +21,7 @@ i18n
   .init({
     fallbackLng: "en",
     debug: true,
-    whitelist: languages,
+    supportedLngs: languages,
 
     interpolation: {
       escapeValue: false // not needed for react as it escapes by default
